@@ -9,7 +9,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=🔥코테%스트렉🔥&fontSize=60" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=🔥코테%20스트릭🔥&fontSize=60" />
 </div>
 <br>
 <div align="center">
